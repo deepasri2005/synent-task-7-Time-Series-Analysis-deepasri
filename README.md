@@ -126,6 +126,14 @@ Total Records: 250+
 The project successfully analyzed historical stock prices, identified trends and seasonality, and generated future forecasts. The findings demonstrate how Time Series Analysis can support data-driven financial decisions and market predictions.
 
 ---
+## Internship Information
+Synent Technologies – Data Science Internship Program
+
+Task: Task 7 – Time_Series_Analysis
+
+Domain: Data Analytics and Business Intelligence
+
+Tool Used: Python
 
 ## Author
 
